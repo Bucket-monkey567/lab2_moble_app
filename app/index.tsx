@@ -1,15 +1,19 @@
-import { Text, View } from "react-native";
+import ToDoList from 'components/ToDoList';
+import React from 'react';
+import { SafeAreaView, StyleSheet } from 'react-native';
+import ToDoForm from './components/ToDoForm';
 
-export default function Index() {
+export default function App() {
   return (
-    <View
-      style={{
-        flex: 1,
-        justifyContent: "center",
-        alignItems: "center",
-      }}
-    >
-      <Text>Edit app/index.tsx to edit this screen.</Text>
-    </View>
+    <SafeAreaView style={styles.container}>
+      <ToDoList />
+      <ToDoForm />
+    </SafeAreaView>
   );
 }
+
+const styles = StyleSheet.create({
+  container: {
+    flex: 1,
+  },
+});
